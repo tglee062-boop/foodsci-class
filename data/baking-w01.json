@@ -1,8 +1,7 @@
 {
-  "title": { "ko": "식빵 — 스트레이트법 (샘플)", "en": "White pan bread — straight dough (sample)" },
+  "title": { "ko": "식빵 — 스트레이트법", "en": "White pan bread — straight dough" },
   "date": "",
   "place": { "ko": "제빵실습실", "en": "Bakery lab" },
-  "notice": { "ko": "※ 샘플 배합입니다. 교수님 배합표로 바꿔서 사용하세요.", "en": "Sample formula — replace with your own." },
 
   "pre": {
     "objectives": [
@@ -33,13 +32,11 @@
       "pieceCount": 4,
       "ingredients": [
         { "name": { "ko": "강력분", "en": "Bread flour" }, "percent": 100 },
-        { "name": { "ko": "물", "en": "Water" }, "percent": 62, "note": { "ko": "밀가루 흡수율 따라 60~63", "en": "60–63 by flour" } },
-        { "name": { "ko": "생이스트", "en": "Fresh yeast" }, "percent": 3 },
-        { "name": { "ko": "제빵개량제", "en": "Bread improver" }, "percent": 1 },
+        { "name": { "ko": "물", "en": "Water" }, "percent": 63 },
+        { "name": { "ko": "이스트", "en": "Yeast" }, "percent": 3 },
         { "name": { "ko": "소금", "en": "Salt" }, "percent": 2 },
-        { "name": { "ko": "설탕", "en": "Sugar" }, "percent": 5 },
-        { "name": { "ko": "버터(쇼트닝)", "en": "Butter (shortening)" }, "percent": 4, "note": { "ko": "클린업 단계에 투입", "en": "add at clean-up" } },
-        { "name": { "ko": "탈지분유", "en": "Skim milk powder" }, "percent": 3 }
+        { "name": { "ko": "설탕", "en": "Sugar" }, "percent": 6 },
+        { "name": { "ko": "버터", "en": "Butter" }, "percent": 4, "note": { "ko": "클린업 단계에 투입", "en": "add at clean-up" } }
       ],
       "note": { "ko": "1개 = 170g × 3덩이 = 510g (풀먼이 아닌 산형 식빵 팬 기준)", "en": "One loaf = 3 × 170 g" }
     },
