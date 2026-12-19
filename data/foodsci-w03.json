@@ -1,0 +1,409 @@
+{
+  "title": { "ko": "탄수화물 — 구조를 그림으로 이해하기", "en": "Carbohydrates — understanding structure visually" },
+  "date": "",
+  "place": "",
+  "notice": {
+    "ko": "교재 『새로 쓰는 식품학』(교문사) 3장을 수업용으로 요약·재구성한 자료입니다. 그림은 모두 새로 그렸습니다.",
+    "en": "Summary of Chapter 3 of the course textbook, restructured for class. All diagrams are redrawn."
+  },
+
+  "pre": {
+    "objectives": [
+      { "ko": "탄수화물을 단당류·소당류·다당류·당 유도체로 분류하고 예를 들 수 있다.", "en": "Classify carbohydrates and give examples." },
+      { "ko": "부제탄소, D/L형, α/β형, 글리코시드성 -OH를 그림으로 구분하고, 환원당과 비환원당을 판별할 수 있다.", "en": "Read chiral carbons, D/L, α/β and the glycosidic -OH from a diagram; tell reducing from non-reducing sugars." },
+      { "ko": "전분의 호화·노화·호정화와 펙틴 겔 형성 조건을 식품 예와 함께 설명할 수 있다.", "en": "Explain gelatinization, retrogradation, dextrinization and pectin gels with food examples." }
+    ],
+    "summary": [
+      { "ko": "탄수화물은 카르보닐기(-CHO 또는 >C=O) 1개와 -OH 2개 이상을 가진 화합물이며, 결합한 단당류 수로 분류한다.", "en": "Carbohydrates have one carbonyl and two or more -OH groups; they are classified by number of sugar units." },
+      { "ko": "물속의 당은 대부분 고리(환상)구조이고, 고리가 될 때 생긴 글리코시드성 -OH가 남아 있으면 환원당(맥아당·유당), 없으면 비환원당(설탕)이다.", "en": "Sugars in water are mostly rings; a free glycosidic -OH makes a reducing sugar (maltose, lactose), none makes it non-reducing (sucrose)." },
+      { "ko": "전분은 물+열로 호화(α화)되고 0~5℃에서 노화(β화)되며, 물 없이 160~170℃로 가열하면 호정화되어 덱스트린이 된다.", "en": "Starch gelatinizes with water and heat, retrogrades at 0–5 °C, and dextrinizes with dry heat at 160–170 °C." }
+    ],
+    "checklist": [
+      { "category": { "ko": "준비물", "en": "Supplies" }, "item": { "ko": "교재 3장 (탄수화물) 한 번 훑어보기", "en": "Skim textbook chapter 3" } },
+      { "category": { "ko": "준비물", "en": "Supplies" }, "item": { "ko": "필기구, 충전된 휴대폰 또는 태블릿", "en": "Pen and a charged phone or tablet" } },
+      { "category": { "ko": "예습", "en": "Preview" }, "item": { "ko": "‘수업 중’ 탭의 피셔 투영식에서 ‘거울에 비추기’ 버튼 눌러 보기", "en": "Try the Mirror button on the Fischer projection" } },
+      { "category": { "ko": "예습", "en": "Preview" }, "item": { "ko": "밥·떡을 냉장고에 두면 왜 딱딱해질지 한 줄로 예상해 보기", "en": "Guess in one line why rice cakes harden in the fridge" } }
+    ]
+  },
+
+  "in": {
+    "concepts": [
+      { "type": "heading", "title": { "ko": "① 탄수화물이란", "en": "① What carbohydrates are" } },
+      {
+        "type": "equation",
+        "title": { "ko": "녹색식물은 광합성으로 포도당을 만든다", "en": "Plants make glucose by photosynthesis" },
+        "alt": { "ko": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (태양에너지, 엽록소)", "en": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂" },
+        "left": [ { "f": "6CO₂", "label": { "ko": "이산화탄소", "en": "carbon dioxide" } }, { "f": "6H₂O", "label": { "ko": "물", "en": "water" } } ],
+        "above": { "ko": "태양에너지", "en": "sunlight" },
+        "below": { "ko": "엽록소", "en": "chlorophyll" },
+        "right": [ { "f": "C₆H₁₂O₆", "label": { "ko": "포도당", "en": "glucose" }, "highlight": true }, { "f": "6O₂", "label": { "ko": "산소", "en": "oxygen" } } ],
+        "note": { "ko": "일반식 Cm(H₂O)n으로 쓰지만, 탄소와 물이 실제로 붙어 있는 화합물은 아니다.", "en": "Written Cm(H₂O)n, but it is not literally carbon bonded to water." }
+      },
+      {
+        "type": "fischer",
+        "title": { "ko": "카르보닐기 1개 + -OH 2개 이상 = 탄수화물", "en": "One carbonyl + two or more -OH" },
+        "lead": { "ko": "가장 작은 당 두 가지. 위쪽 끝이 알데히드기(-CHO)면 알도오스, 가운데 케톤기(>C=O)면 케토오스.", "en": "The two smallest sugars: aldehyde (aldose) vs ketone (ketose)." },
+        "showRef": false,
+        "items": [
+          { "name": { "ko": "글리세르알데히드", "en": "Glyceraldehyde" }, "caption": { "ko": "알데히드기 → 알도오스", "en": "aldehyde → aldose" }, "top": "CHO", "rows": [["H", "OH"]], "bottom": "CH₂OH" },
+          { "name": { "ko": "디히드록시아세톤", "en": "Dihydroxyacetone" }, "caption": { "ko": "케톤기 → 케토오스", "en": "ketone → ketose" }, "top": "CH₂OH", "rows": ["C=O"], "bottom": "CH₂OH" }
+        ]
+      },
+      {
+        "type": "flow",
+        "title": { "ko": "결합한 단당류 수에 따른 분류", "en": "Classification by number of units" },
+        "steps": [
+          { "label": { "ko": "단당류", "en": "Monosaccharide" }, "sub": "1", "desc": { "ko": "더 이상 가수분해되지 않는 당. 5탄당(리보오스·자일로오스), 6탄당(포도당·과당·갈락토오스·만노오스).", "en": "Cannot be hydrolyzed further. Pentoses, hexoses." } },
+          { "label": { "ko": "이당류", "en": "Disaccharide" }, "sub": "2", "desc": { "ko": "단당류 2개. 설탕(자당), 맥아당, 유당.", "en": "Two units: sucrose, maltose, lactose." } },
+          { "label": { "ko": "소당류(올리고당)", "en": "Oligosaccharide" }, "sub": "2~8", "desc": { "ko": "단당류 2~8개. 3당류 라피노오스, 4당류 스타키오스 (이당류도 소당류에 포함).", "en": "2–8 units: raffinose (3), stachyose (4)." } },
+          { "label": { "ko": "다당류", "en": "Polysaccharide" }, "sub": { "ko": "수백~수천", "en": "hundreds+" }, "desc": { "ko": "단순다당류(한 종류: 전분·글리코겐·셀룰로오스), 복합다당류(두 종류 이상: 펙틴·한천·알긴산).", "en": "Simple (starch, glycogen, cellulose) or complex (pectin, agar, alginate)." } }
+        ]
+      },
+
+      { "type": "heading", "title": { "ko": "② 부제탄소와 D/L형", "en": "② Chiral carbon and D/L" } },
+      {
+        "type": "fischer",
+        "title": { "ko": "거울에 비춘 두 분자 = D형과 L형", "en": "Mirror images = D and L" },
+        "lead": { "ko": "버튼을 눌러 거울상을 만들어 보세요. 노란 띠의 -OH가 오른쪽이면 D형, 왼쪽이면 L형입니다.", "en": "Press the button. -OH on the right of the yellow band = D, left = L." },
+        "mirror": true,
+        "items": [
+          { "name": { "ko": "D-글리세르알데히드", "en": "D-Glyceraldehyde" }, "mirrorName": { "ko": "L-글리세르알데히드", "en": "L-Glyceraldehyde" }, "top": "CHO", "rows": [["H", "OH"]], "bottom": "CH₂OH" },
+          { "name": { "ko": "D-포도당", "en": "D-Glucose" }, "mirrorName": { "ko": "L-포도당", "en": "L-Glucose" }, "top": "CHO", "rows": [["H", "OH"], ["HO", "H"], ["H", "OH"], ["H", "OH"]], "bottom": "CH₂OH" }
+        ],
+        "note": { "ko": "D/L은 ‘배치’이고, 편광을 어느 쪽으로 돌리는지(+ 우선성 / − 좌선성)와는 별개다. 예: D-과당은 좌선성(−).", "en": "D/L is configuration, independent of optical rotation (+/−). D-fructose is levorotatory." }
+      },
+      {
+        "type": "isomers",
+        "title": { "ko": "부제탄소가 n개면 입체이성체는 2ⁿ개", "en": "n chiral carbons → 2ⁿ stereoisomers" },
+        "lead": { "ko": "부제탄소: 네 팔에 모두 다른 원자(단)가 붙은 탄소. 슬라이더를 움직여 보세요.", "en": "A chiral carbon has four different groups. Move the slider." },
+        "start": 4, "max": 4,
+        "examples": {
+          "1": { "ko": "3탄당(글리세르알데히드): 부제탄소 1개 → D·L 2개", "en": "Triose: 1 → 2" },
+          "2": { "ko": "4탄당 알도오스: 부제탄소 2개 → 4개", "en": "Aldotetrose: 2 → 4" },
+          "3": { "ko": "5탄당 알도오스(리보오스 등): 부제탄소 3개 → 8개", "en": "Aldopentose (ribose…): 3 → 8" },
+          "4": { "ko": "6탄당 알도오스(포도당 등, 쇄상): 부제탄소 4개 → 16개 (D형 8 + L형 8)", "en": "Aldohexose (glucose…): 4 → 16" }
+        }
+      },
+      {
+        "type": "fischer",
+        "title": { "ko": "식품의 주요 6탄당 — 포도당과 어디가 다를까?", "en": "Main hexoses — where do they differ from glucose?" },
+        "lead": { "ko": "주황 점선 칸이 포도당과 -OH 방향이 다른 자리입니다.", "en": "Dashed orange rows differ from glucose." },
+        "compare": true,
+        "items": [
+          { "name": { "ko": "D-포도당", "en": "D-Glucose" }, "caption": { "ko": "전분·설탕·맥아당·유당의 구성당", "en": "unit of starch, sucrose…" }, "top": "CHO", "rows": [["H", "OH"], ["HO", "H"], ["H", "OH"], ["H", "OH"]], "bottom": "CH₂OH" },
+          { "name": { "ko": "D-만노오스", "en": "D-Mannose" }, "caption": { "ko": "C2만 다름 · 곤약 글루코만난", "en": "differs at C2 · glucomannan" }, "top": "CHO", "rows": [["HO", "H"], ["HO", "H"], ["H", "OH"], ["H", "OH"]], "bottom": "CH₂OH" },
+          { "name": { "ko": "D-갈락토오스", "en": "D-Galactose" }, "caption": { "ko": "C4만 다름 · 유당·한천", "en": "differs at C4 · lactose, agar" }, "top": "CHO", "rows": [["H", "OH"], ["HO", "H"], ["HO", "H"], ["H", "OH"]], "bottom": "CH₂OH" },
+          { "name": { "ko": "D-과당", "en": "D-Fructose" }, "caption": { "ko": "C2가 케톤기 · 과일·꿀, 가장 달다", "en": "ketone at C2 · sweetest" }, "top": "CH₂OH", "rows": ["C=O", ["HO", "H"], ["H", "OH"], ["H", "OH"]], "bottom": "CH₂OH" }
+        ]
+      },
+      {
+        "type": "fischer",
+        "title": { "ko": "식품의 주요 5탄당", "en": "Main pentoses" },
+        "lead": { "ko": "L-아라비노오스는 기준 탄소의 -OH가 왼쪽 → L형. 펜토산·펙틴질·헤미셀룰로오스의 구성분.", "en": "L-arabinose: reference -OH on the left → L." },
+        "compare": true,
+        "items": [
+          { "name": { "ko": "D-리보오스", "en": "D-Ribose" }, "caption": { "ko": "RNA·ATP 구성분", "en": "RNA, ATP" }, "top": "CHO", "rows": [["H", "OH"], ["H", "OH"], ["H", "OH"]], "bottom": "CH₂OH" },
+          { "name": { "ko": "D-자일로오스", "en": "D-Xylose" }, "caption": { "ko": "자일란 구성당 → 환원하면 자일리톨", "en": "xylan → xylitol" }, "top": "CHO", "rows": [["H", "OH"], ["HO", "H"], ["H", "OH"]], "bottom": "CH₂OH" },
+          { "name": { "ko": "L-아라비노오스", "en": "L-Arabinose" }, "caption": { "ko": "아라반·펙틴질", "en": "araban, pectins" }, "top": "CHO", "rows": [["H", "OH"], ["HO", "H"], ["HO", "H"]], "bottom": "CH₂OH" }
+        ]
+      },
+
+      { "type": "heading", "title": { "ko": "③ 고리(환상)구조와 변선광", "en": "③ Ring structure and mutarotation" } },
+      {
+        "type": "mol3d",
+        "title": { "ko": "3D로 보기 — 사슬이 고리로 닫히는 순간", "en": "In 3D — the moment the chain closes into a ring" },
+        "lead": { "ko": "슬라이더를 움직이거나 ▶ 재생을 누르세요. 손가락으로 돌려 보고, 하스식의 평평한 육각형이 실제로는 의자 모양(chair)으로 접혀 있다는 것도 확인해 보세요.", "en": "Move the slider or press Play. Rotate it and notice the real ring is a folded chair, not a flat hexagon." },
+        "src": "mol3d/sugars.json",
+        "start": "glc_a",
+        "source": { "ko": "RDKit(ETKDG v3) + MMFF94 역장으로 계산한 좌표. 중간 단계는 두 구조를 이은 것으로 실제 반응 경로가 아님. 평형 비율은 25℃ 수용액 문헌 대략값.", "en": "Coordinates from RDKit + MMFF94; intermediate frames are interpolated, not a computed reaction path." }
+      },
+      {
+        "type": "haworth",
+        "title": { "ko": "포도당은 물속에서 6각 고리(피라노오스)가 된다", "en": "Glucose forms a 6-membered ring (pyranose)" },
+        "lead": { "ko": "C1의 -OH(초록 원)가 고리 아래면 α형, 위면 β형. ‘물에 녹이기’를 눌러 선광도 변화를 보세요.", "en": "C1 -OH down = α, up = β. Press Dissolve to watch the rotation change." },
+        "name": { "ko": "D-글루코피라노오스", "en": "D-Glucopyranose" },
+        "ring": "pyranose",
+        "atoms": [
+          { "c": "1", "anomeric": true, "up": "H", "down": "OH" },
+          { "c": "2", "up": "H", "down": "OH" },
+          { "c": "3", "up": "OH", "down": "H" },
+          { "c": "4", "up": "H", "down": "OH" },
+          { "c": "5", "up": "CH₂OH", "down": "H" },
+          { "o": true }
+        ],
+        "start": "alpha",
+        "anomers": {
+          "alpha": { "up": "H", "down": "OH", "desc": { "ko": "α-D-포도당: 글리코시드성 -OH가 고리 아래. 결정 포도당은 이 형태이며 선광도 +112°.", "en": "α: glycosidic -OH below the ring. Crystalline glucose, +112°." } },
+          "beta": { "up": "OH", "down": "H", "desc": { "ko": "β-D-포도당: 글리코시드성 -OH가 고리 위(CH₂OH와 같은 쪽). 선광도 +19°.", "en": "β: glycosidic -OH above the ring, +19°." } }
+        },
+        "mutarotation": {
+          "alpha": 112, "beta": 19, "eq": 52, "max": 120,
+          "ratio": { "alpha": 38, "beta": 62 },
+          "desc": { "ko": "물에 녹이면 고리가 열렸다 닫히며 α ⇄ β가 바뀌어, 선광도가 +112°에서 +52°로 내려가 멈춘다 = 변선광(mutarotation).", "en": "In water the ring opens and closes (α ⇄ β); rotation falls from +112° to +52° = mutarotation." }
+        }
+      },
+      {
+        "type": "haworth",
+        "title": { "ko": "과당은 5각 고리(퓨라노오스)도 만든다", "en": "Fructose also forms a 5-membered ring (furanose)" },
+        "lead": { "ko": "케토오스는 C2가 고리를 닫는 탄소(글리코시드성 -OH 위치)입니다.", "en": "In a ketose, C2 is the anomeric carbon." },
+        "name": { "ko": "D-프룩토퓨라노오스", "en": "D-Fructofuranose" },
+        "ring": "furanose",
+        "atoms": [
+          { "c": "2", "anomeric": true, "up": "OH", "down": "CH₂OH" },
+          { "c": "3", "up": "OH", "down": "H" },
+          { "c": "4", "up": "H", "down": "OH" },
+          { "c": "5", "up": "CH₂OH", "down": "H" },
+          { "o": true }
+        ],
+        "start": "beta",
+        "anomers": {
+          "alpha": { "up": "CH₂OH", "down": "OH", "desc": { "ko": "α-D-과당: C2의 -OH가 아래.", "en": "α: C2 -OH down." } },
+          "beta": { "up": "OH", "down": "CH₂OH", "desc": { "ko": "β-D-과당: C2의 -OH가 위. β형이 더 달고, 온도가 오르면 α형이 늘어 단맛이 약해진다 → 과일은 차게 먹으면 더 달다.", "en": "β is sweeter; heating raises the α share, so cold fruit tastes sweeter." } }
+        }
+      },
+
+      { "type": "heading", "title": { "ko": "④ 이당류와 환원성", "en": "④ Disaccharides and reducing power" } },
+      {
+        "type": "disaccharide",
+        "title": { "ko": "맥아당(엿당)", "en": "Maltose" },
+        "name": { "ko": "맥아당", "en": "Maltose" },
+        "left": { "name": { "ko": "α-포도당", "en": "α-glucose" }, "short": { "ko": "포도당", "en": "Glc" }, "ring": "pyranose" },
+        "right": { "name": { "ko": "포도당", "en": "glucose" }, "short": { "ko": "포도당", "en": "Glc" }, "ring": "pyranose" },
+        "bond": "α-1,4",
+        "reducing": true,
+        "note": { "ko": "전분을 아밀라아제로 분해해 얻음. 오른쪽 포도당의 C1 -OH가 남아 있어 환원당. 감미도 약 50~60.", "en": "From starch by amylase. Free C1 -OH → reducing." }
+      },
+      {
+        "type": "disaccharide",
+        "title": { "ko": "유당(젖당)", "en": "Lactose" },
+        "name": { "ko": "유당", "en": "Lactose" },
+        "left": { "name": { "ko": "β-갈락토오스", "en": "β-galactose" }, "short": { "ko": "갈락토오스", "en": "Gal" }, "ring": "pyranose" },
+        "right": { "name": { "ko": "포도당", "en": "glucose" }, "short": { "ko": "포도당", "en": "Glc" }, "ring": "pyranose" },
+        "bond": "β-1,4",
+        "reducing": true,
+        "note": { "ko": "포유동물의 젖에만 있음(모유 약 7%, 우유 약 4.5%). 환원당.", "en": "Only in milk. Reducing." }
+      },
+      {
+        "type": "disaccharide",
+        "title": { "ko": "설탕(자당)", "en": "Sucrose" },
+        "name": { "ko": "설탕", "en": "Sucrose" },
+        "left": { "name": { "ko": "α-포도당", "en": "α-glucose" }, "short": { "ko": "포도당", "en": "Glc" }, "ring": "pyranose" },
+        "right": { "name": { "ko": "β-과당", "en": "β-fructose" }, "short": { "ko": "과당", "en": "Fru" }, "ring": "furanose" },
+        "bond": "α-1,2",
+        "reducing": false,
+        "note": { "ko": "포도당 C1과 과당 C2의 글리코시드성 -OH끼리 결합 → 남은 것이 없어 비환원당, 변선광도 없음. 감미도의 표준(100). 가수분해하면 전화당(포도당+과당, 설탕보다 닮).", "en": "Both glycosidic -OH are used → non-reducing; sweetness standard (100). Hydrolysis gives invert sugar." }
+      },
+      {
+        "type": "compare",
+        "title": { "ko": "환원당 판별법: 글리코시드성 -OH가 남아 있나?", "en": "Is a glycosidic -OH left?" },
+        "sides": [
+          { "title": { "ko": "✅ 환원당 (있음)", "en": "✅ Reducing (yes)" }, "tone": "a", "items": [ { "ko": "모든 단당류", "en": "All monosaccharides" }, { "ko": "맥아당, 유당", "en": "Maltose, lactose" }, { "ko": "→ 아미노-카르보닐(마이야르) 갈변에 참여", "en": "→ take part in Maillard browning" } ] },
+          { "title": { "ko": "❌ 비환원당 (없음)", "en": "❌ Non-reducing (no)" }, "tone": "b", "items": [ { "ko": "설탕(자당)", "en": "Sucrose" }, { "ko": "두 -OH가 서로 결합에 쓰임", "en": "Both -OH used in the bond" } ] }
+        ]
+      },
+
+      { "type": "heading", "title": { "ko": "⑤ 전분: 아밀로오스와 아밀로펙틴", "en": "⑤ Starch: amylose and amylopectin" } },
+      {
+        "type": "chain",
+        "title": { "ko": "아밀로오스 — 포도당이 α-1,4로 길게 연결", "en": "Amylose — linear α-1,4 chain" },
+        "desc": { "ko": "육각형 1개 = 포도당 1개. 효소 버튼을 눌러 어떻게 잘리는지 보세요.", "en": "Each hexagon = one glucose. Press an enzyme button." },
+        "units": 14,
+        "bond": "α-1,4",
+        "enzymes": ["alpha", "beta", "gluco"]
+      },
+      {
+        "type": "chain",
+        "title": { "ko": "아밀로펙틴 — α-1,6 결합으로 가지가 달림", "en": "Amylopectin — branched by α-1,6" },
+        "desc": { "ko": "보라색 선이 가지(α-1,6). α·β-아밀라아제는 이 결합을 못 끊어 ‘한계 덱스트린’이 남습니다.", "en": "Purple = α-1,6 branch; α- and β-amylase cannot cut it → limit dextrin." },
+        "units": 14,
+        "bond": "α-1,4",
+        "branch": { "at": 8, "units": 5 },
+        "enzymes": ["alpha", "beta", "gluco"]
+      },
+      {
+        "type": "helix",
+        "title": { "ko": "요오드 반응 — 나선 안에 요오드가 들어간다", "en": "Iodine test — iodine inside the helix" },
+        "desc": { "ko": "아밀로오스는 포도당 6개가 한 바퀴인 나선. 그 속에 요오드가 들어가 청색(포접화합물). 가지가 많은 아밀로펙틴은 적자색.", "en": "Amylose helix (6 glucose per turn) traps iodine → blue; amylopectin → red-violet." }
+      },
+      {
+        "type": "table",
+        "title": { "ko": "아밀로오스 vs 아밀로펙틴 한눈에", "en": "Amylose vs amylopectin" },
+        "columns": [ { "ko": "구분", "en": "" }, { "ko": "아밀로오스", "en": "Amylose" }, { "ko": "아밀로펙틴", "en": "Amylopectin" } ],
+        "rows": [
+          [ { "ko": "모양", "en": "Shape" }, { "ko": "직선·나선", "en": "linear helix" }, { "ko": "나뭇가지", "en": "branched" } ],
+          [ { "ko": "결합", "en": "Bonds" }, "α-1,4", "α-1,4 + α-1,6" ],
+          [ { "ko": "요오드 반응", "en": "Iodine" }, { "ko": "청색", "en": "blue" }, { "ko": "자색(적자색)", "en": "red-violet" } ],
+          [ { "ko": "노화", "en": "Retrogradation" }, { "ko": "쉬움", "en": "easy" }, { "ko": "어려움", "en": "hard" } ],
+          [ { "ko": "포접화합물", "en": "Inclusion complex" }, { "ko": "형성함", "en": "yes" }, { "ko": "형성 안 함", "en": "no" } ]
+        ]
+      },
+      {
+        "type": "bars",
+        "title": { "ko": "전분별 아밀로오스 함량 (%)", "en": "Amylose content by starch (%)" },
+        "lead": { "ko": "찹쌀·찰옥수수는 거의 아밀로펙틴뿐 → 끈기가 크고 노화가 느리다.", "en": "Waxy starches are nearly all amylopectin → sticky, slow to stale." },
+        "unit": "%", "max": 30,
+        "items": [
+          { "label": { "ko": "찹쌀", "en": "Glutinous rice" }, "value": 0 },
+          { "label": { "ko": "찰옥수수", "en": "Waxy corn" }, "min": 0, "value": 6 },
+          { "label": { "ko": "타피오카", "en": "Tapioca" }, "value": 18 },
+          { "label": { "ko": "쌀", "en": "Rice" }, "value": 20 },
+          { "label": { "ko": "고구마", "en": "Sweet potato" }, "value": 20 },
+          { "label": { "ko": "감자", "en": "Potato" }, "value": 23 },
+          { "label": { "ko": "밀", "en": "Wheat" }, "value": 25 },
+          { "label": { "ko": "옥수수", "en": "Corn" }, "value": 26 },
+          { "label": { "ko": "보리", "en": "Barley" }, "value": 27 }
+        ],
+        "source": { "ko": "원 교안 표 2-4-3b (원출처 확인 필요)", "en": "Original lecture table 2-4-3b" }
+      },
+      {
+        "type": "chain",
+        "title": { "ko": "섬유소(셀룰로오스) — β-1,4 결합", "en": "Cellulose — β-1,4" },
+        "desc": { "ko": "포도당이 한 칸씩 뒤집혀(● 위·아래 번갈아) 이어진 β-1,4 결합. 사람은 이 결합을 끊는 효소가 없어 열량이 거의 없지만, 장운동을 돕는 정장 효과가 있다.", "en": "Units alternate (β-1,4). Humans lack the enzyme, so it gives little energy but aids bowel movement." },
+        "units": 12,
+        "bond": "β-1,4",
+        "flip": true
+      },
+
+      { "type": "heading", "title": { "ko": "⑥ 전분의 호화 · 노화 · 호정화", "en": "⑥ Gelatinization · retrogradation · dextrinization" } },
+      {
+        "type": "flow",
+        "title": { "ko": "밥이 되고, 식으면 굳는 과정", "en": "From raw starch to cooked and back" },
+        "lead": { "ko": "각 단계를 눌러 설명을 보세요.", "en": "Tap a step." },
+        "arrows": [ { "ko": "물+가열", "en": "water+heat" }, { "ko": "계속 가열", "en": "keep heating" }, { "ko": "냉각", "en": "cool" }, { "ko": "0~5℃ 방치", "en": "0–5 °C" } ],
+        "steps": [
+          { "art": "bundle", "label": { "ko": "생전분 (β-전분)", "en": "Raw starch (β)" }, "desc": { "ko": "분자들이 수소결합으로 빽빽이 묶인 미셀(다발) 구조. 규칙적이라 소화가 어렵다.", "en": "Tightly packed micelles held by hydrogen bonds; hard to digest." } },
+          { "art": "swell", "label": { "ko": "팽윤", "en": "Swelling" }, "desc": { "ko": "물 분자가 다발 사이로 들어가 입자가 부푼다. 수분이 많을수록 호화가 빠르다.", "en": "Water enters and the granule swells." } },
+          { "art": "sol", "label": { "ko": "호화 (α-전분)", "en": "Gelatinized (α)" }, "tone": "good", "desc": { "ko": "수소결합이 끊겨 다발이 무너지고 콜로이드 용액이 된다. 부드럽고 소화가 쉽다. 최저 온도 약 60℃, 입자가 작은 쌀(약 98℃)이 감자(약 70℃)보다 높다.", "en": "Bonds break; colloidal solution; soft and digestible." } },
+          { "art": "gel", "label": { "ko": "겔", "en": "Gel" }, "desc": { "ko": "농도가 높거나 식으면 그물 구조 속에 물을 가둔 반고체 겔이 된다 (예: 묵).", "en": "Cools into a semi-solid gel that traps water." } },
+          { "art": "retro", "label": { "ko": "노화 (β화)", "en": "Retrograded" }, "tone": "bad", "desc": { "ko": "저온에서 오래 두면 분자가 다시 모여 결정성 다발을 만든다 → 딱딱하고 소화가 어려움. 생전분과 똑같은 구조로 돌아가지는 않는다. 예: 굳은 떡, 식은 밥, 묵은 빵.", "en": "Molecules realign → hard, less digestible (stale bread, hard rice cake)." } }
+        ]
+      },
+      {
+        "type": "compare",
+        "title": { "ko": "노화를 막으려면 — 조건 정리", "en": "Preventing retrogradation" },
+        "sides": [
+          { "title": { "ko": "🔺 노화가 잘 일어남", "en": "🔺 Promotes" }, "tone": "b", "chips": [ { "ko": "수분 30~60%", "en": "water 30–60%" }, "0~5℃", { "ko": "아밀로오스 많음", "en": "high amylose" }, { "ko": "곡류 전분", "en": "cereal starch" }, { "ko": "산성", "en": "acidic" } ], "items": [ { "ko": "빵·밥을 냉장 보관하면 오히려 빨리 굳는다", "en": "Refrigerated bread stales faster" } ] },
+          { "title": { "ko": "🛡️ 노화 억제", "en": "🛡️ Prevents" }, "tone": "a", "chips": [ { "ko": "수분 15% 이하", "en": "water ≤15%" }, { "ko": "60℃ 이상 보온", "en": "keep ≥60 °C" }, { "ko": "급속 냉동", "en": "quick freezing" }, { "ko": "설탕(탈수제)", "en": "sugar" }, { "ko": "유화제", "en": "emulsifier" } ], "items": [ { "ko": "건조: 쿠키·건빵·라면", "en": "Dry: cookies, ramen" }, { "ko": "보온밥솥의 밥, 냉동 밥·면", "en": "Rice cooker, frozen rice" }, { "ko": "설탕: 양갱 / 유화제: 빵", "en": "Sugar: yanggaeng / emulsifier: bread" } ] }
+        ]
+      },
+      {
+        "type": "flow",
+        "title": { "ko": "호정화 — 물 없이 160~170℃로 볶거나 구우면", "en": "Dextrinization — dry heat 160–170 °C" },
+        "arrows": [ { "ko": "건열 160~170℃", "en": "dry heat" } ],
+        "steps": [
+          { "art": "bundle", "label": { "ko": "전분", "en": "Starch" }, "desc": { "ko": "물을 넣지 않은 전분.", "en": "Starch without water." } },
+          { "art": "dextrin", "label": { "ko": "호정 (덱스트린)", "en": "Dextrin" }, "tone": "good", "desc": { "ko": "사슬이 짧게 끊어져 물에 잘 녹고 소화가 잘 된다. 예: 토스트, 비스킷, 뻥튀기, 미숫가루, 볶은 곡류.", "en": "Short chains; soluble and digestible. Toast, biscuits, puffed grains." } }
+        ]
+      },
+      {
+        "type": "flow",
+        "title": { "ko": "전분이 분해될 때 덱스트린의 변화", "en": "Dextrin stages during hydrolysis" },
+        "steps": [
+          { "label": { "ko": "아밀로덱스트린", "en": "Amylodextrin" }, "sub": { "ko": "요오드: 청색", "en": "iodine: blue" }, "desc": { "ko": "분해 초기, 사슬이 아직 길다.", "en": "Early stage, still long chains." } },
+          { "label": { "ko": "에리트로덱스트린", "en": "Erythrodextrin" }, "sub": { "ko": "요오드: 적갈색", "en": "iodine: red-brown" }, "desc": { "ko": "더 짧아짐.", "en": "Shorter." } },
+          { "label": { "ko": "아크로덱스트린", "en": "Achrodextrin" }, "sub": { "ko": "요오드: 무색", "en": "iodine: none" }, "desc": { "ko": "나선을 만들기에 너무 짧아 요오드 반응이 없어진다.", "en": "Too short to form a helix." } },
+          { "label": { "ko": "말토덱스트린", "en": "Maltodextrin" }, "desc": { "ko": "맥아당 직전 단계.", "en": "Just before maltose." } },
+          { "label": { "ko": "맥아당·포도당", "en": "Maltose · glucose" }, "tone": "good", "desc": { "ko": "최종 산물. 엿·물엿·식혜의 단맛.", "en": "End products; sweetness of malt syrup and sikhye." } }
+        ]
+      },
+
+      { "type": "heading", "title": { "ko": "⑦ 펙틴과 겔", "en": "⑦ Pectin and gels" } },
+      {
+        "type": "flow",
+        "title": { "ko": "과일이 익으면 펙틴이 변한다", "en": "Pectin changes as fruit ripens" },
+        "arrows": [ { "ko": "숙성", "en": "ripen" }, { "ko": "과숙", "en": "overripe" } ],
+        "steps": [
+          { "art": "fruit1", "label": { "ko": "프로토펙틴", "en": "Protopectin" }, "sub": { "ko": "덜 익은 과일", "en": "unripe" }, "desc": { "ko": "물에 녹지 않고 겔을 만들지 못함. 과일이 단단하다.", "en": "Insoluble, no gel; firm fruit." } },
+          { "art": "fruit2", "label": { "ko": "펙틴·펙틴산", "en": "Pectin · pectinic acid" }, "sub": { "ko": "잘 익은 과일", "en": "ripe" }, "tone": "good", "desc": { "ko": "수용성, 겔 형성 능력 있음 → 잼을 만들기 좋은 시기. 갈락투론산 사슬의 -COOH 일부가 메틸에스테르(-COOCH₃).", "en": "Soluble, gels well → best for jam." } },
+          { "art": "fruit3", "label": { "ko": "펙트산", "en": "Pectic acid" }, "sub": { "ko": "너무 익은 과일", "en": "overripe" }, "tone": "bad", "desc": { "ko": "메틸에스테르가 없어 겔을 못 만든다. 과일이 물러진다.", "en": "No methyl esters → no gel; fruit turns mushy." } }
+        ]
+      },
+      {
+        "type": "compare",
+        "title": { "ko": "고메톡실 펙틴 vs 저메톡실 펙틴의 겔", "en": "High- vs low-methoxyl pectin gels" },
+        "sides": [
+          { "title": { "ko": "고메톡실 펙틴 — 산 + 당", "en": "High-methoxyl — acid + sugar" }, "tone": "a", "art": "hm-gel", "chips": [ "pH 3.2~3.5", { "ko": "당 65~70%", "en": "sugar 65–70%" }, { "ko": "펙틴 0.2~1.5%", "en": "pectin 0.2–1.5%" } ], "items": [ { "ko": "펙틴 사슬 사이 수소결합(빨간 점선)으로 그물 구조", "en": "Hydrogen bonds (red dashes) link chains" }, { "ko": "예: 일반 잼·젤리", "en": "Regular jam and jelly" } ] },
+          { "title": { "ko": "저메톡실 펙틴 — Ca²⁺", "en": "Low-methoxyl — Ca²⁺" }, "tone": "b", "art": "lm-gel", "chips": [ { "ko": "2가 금속이온", "en": "divalent ions" }, { "ko": "당이 적어도 OK", "en": "low sugar OK" } ], "items": [ { "ko": "Ca²⁺가 카르복실기 사이를 다리처럼 연결", "en": "Ca²⁺ bridges carboxyl groups" }, { "ko": "예: 저당 잼", "en": "Low-sugar jam" } ] }
+        ]
+      },
+      {
+        "type": "table",
+        "title": { "ko": "펙틴 분해효소와 식품 변화", "en": "Pectin enzymes" },
+        "columns": [ { "ko": "효소", "en": "Enzyme" }, { "ko": "작용", "en": "Action" }, { "ko": "식품에서", "en": "In food" } ],
+        "rows": [
+          [ { "ko": "프로토펙티나아제", "en": "Protopectinase" }, { "ko": "프로토펙틴 → 수용성 펙틴", "en": "protopectin → soluble pectin" }, { "ko": "과일이 익으며 연해짐", "en": "fruit softens" } ],
+          [ { "ko": "펙틴 에스테라아제", "en": "Pectin esterase" }, { "ko": "메틸에스테르 결합 분해", "en": "removes methyl esters" }, { "ko": "조직이 단단해지거나 발효 중 메탄올 생성", "en": "firming, methanol in fermentation" } ],
+          [ { "ko": "폴리갈락투로나아제", "en": "Polygalacturonase" }, { "ko": "갈락투론산 사슬 분해", "en": "cuts the chain" }, { "ko": "절임식품이 물러짐(연부)", "en": "pickles go soft" } ]
+        ]
+      }
+    ]
+  },
+
+  "post": {
+    "quiz": [
+      {
+        "type": "mc",
+        "question": { "ko": "다음 중 비환원당은?", "en": "Which is a non-reducing sugar?" },
+        "options": [ { "ko": "맥아당", "en": "Maltose" }, { "ko": "유당", "en": "Lactose" }, { "ko": "설탕(자당)", "en": "Sucrose" }, { "ko": "포도당", "en": "Glucose" } ],
+        "answer": 2,
+        "explanation": { "ko": "설탕은 포도당 C1과 과당 C2의 글리코시드성 -OH끼리 결합해 남은 -OH가 없으므로 비환원당이다. 모든 단당류와 맥아당·유당은 환원당.", "en": "Both glycosidic -OH groups are used in sucrose's bond." }
+      },
+      {
+        "type": "mc",
+        "question": { "ko": "전분의 노화가 가장 잘 일어나는 조건은?", "en": "Retrogradation is fastest at…" },
+        "options": [ { "ko": "수분 10% 이하, 80℃", "en": "≤10% water, 80 °C" }, { "ko": "수분 30~60%, 0~5℃", "en": "30–60% water, 0–5 °C" }, { "ko": "수분 70% 이상, 60℃ 이상", "en": "≥70% water, ≥60 °C" }, { "ko": "수분 15% 이하, -20℃ 급속냉동", "en": "≤15% water, quick-frozen" } ],
+        "answer": 1,
+        "explanation": { "ko": "수분 30~60%, 냉장 온도(0~5℃)에서 노화가 가장 잘 일어난다. 그래서 빵을 냉장 보관하면 빨리 굳는다.", "en": "30–60% water at refrigerator temperature; that is why chilled bread stales fast." }
+      },
+      {
+        "type": "mc",
+        "question": { "ko": "저메톡실 펙틴이 겔을 만들 때 꼭 필요한 것은?", "en": "Low-methoxyl pectin gels need…" },
+        "options": [ { "ko": "당 65~70%", "en": "65–70% sugar" }, { "ko": "Ca²⁺ 같은 2가 금속이온", "en": "Divalent ions such as Ca²⁺" }, { "ko": "pH 7 이상의 알칼리", "en": "Alkali above pH 7" }, { "ko": "160℃ 이상의 건열", "en": "Dry heat above 160 °C" } ],
+        "answer": 1,
+        "explanation": { "ko": "저메톡실 펙틴은 Ca²⁺가 카르복실기 사이를 연결해 겔이 되므로 당이 적어도 된다. 당 65~70%·pH 3.2~3.5는 고메톡실 펙틴의 조건.", "en": "Ca²⁺ bridges carboxyl groups; high sugar and low pH are for high-methoxyl pectin." }
+      },
+      {
+        "type": "ox",
+        "question": { "ko": "아밀로펙틴은 요오드 반응에서 청색을 나타낸다.", "en": "Amylopectin turns blue with iodine." },
+        "answer": "X",
+        "explanation": { "ko": "청색은 나선 속에 요오드를 가두는 아밀로오스. 가지가 많은 아밀로펙틴은 자색(적자색)이다.", "en": "Blue is amylose; amylopectin gives red-violet." }
+      },
+      {
+        "type": "ox",
+        "question": { "ko": "전분을 물 없이 160~170℃로 가열하면 덱스트린이 생기는데, 이것을 호정화라 한다.", "en": "Dry-heating starch to 160–170 °C makes dextrin (dextrinization)." },
+        "answer": "O",
+        "explanation": { "ko": "호정화(dextrinization). 덱스트린은 물에 잘 녹고 소화가 잘 된다. 예: 토스트, 뻥튀기, 미숫가루.", "en": "Dextrins are soluble and digestible: toast, puffed grains." }
+      }
+    ],
+    "review": [
+      { "ko": "피셔 투영식을 보고 D/L형과 부제탄소를 바로 찾을 수 있는가?", "en": "Can you find D/L and chiral carbons on a Fischer projection?" },
+      { "ko": "하스 구조에서 글리코시드성 -OH 위치로 α/β와 환원성을 설명할 수 있는가?", "en": "Can you explain α/β and reducing power from a Haworth ring?" },
+      { "ko": "빵이 냉장고에서 빨리 굳는 이유를 ‘노화 조건’으로 설명할 수 있는가?", "en": "Can you explain why bread stales in the fridge?" }
+    ],
+    "feedbackUrl": ""
+  },
+
+  "glossary": [
+    { "ko": "단당류", "en": "monosaccharide", "def": { "ko": "더 이상 가수분해되지 않는 가장 작은 당. 예: 포도당, 과당.", "en": "Smallest sugar unit, e.g. glucose." } },
+    { "ko": "소당류(올리고당)", "en": "oligosaccharide", "def": { "ko": "단당류 2~8개가 결합한 당. 이당류 포함.", "en": "2–8 sugar units." } },
+    { "ko": "다당류", "en": "polysaccharide", "def": { "ko": "단당류 수백~수천 개가 결합한 고분자 탄수화물. 예: 전분, 섬유소.", "en": "Polymer of many sugar units." } },
+    { "ko": "부제탄소", "en": "asymmetric (chiral) carbon", "def": { "ko": "네 결합 자리에 모두 다른 원자(단)가 붙은 탄소. n개면 입체이성체 2ⁿ개.", "en": "Carbon with four different groups; 2ⁿ stereoisomers." } },
+    { "ko": "선광성", "en": "optical rotation", "def": { "ko": "당 용액이 편광면을 회전시키는 성질. 오른쪽(+) 우선성, 왼쪽(−) 좌선성.", "en": "Rotation of polarized light: + dextro, − levo." } },
+    { "ko": "변선광", "en": "mutarotation", "def": { "ko": "포도당 용액의 선광도가 α⇄β 평형에 따라 +112°에서 +52°로 변하는 현상.", "en": "Change of rotation to equilibrium (+112° → +52°)." } },
+    { "ko": "피라노오스", "en": "pyranose", "def": { "ko": "6원환(산소 1 + 탄소 5) 고리 구조의 당.", "en": "Six-membered ring sugar." } },
+    { "ko": "퓨라노오스", "en": "furanose", "def": { "ko": "5원환 고리 구조의 당. 예: 설탕 속 과당.", "en": "Five-membered ring sugar." } },
+    { "ko": "글리코시드성 -OH", "en": "glycosidic (hemiacetal) hydroxyl", "def": { "ko": "고리가 될 때 새로 생긴 반응성 큰 -OH (알도오스 C1, 케토오스 C2). 남아 있으면 환원당.", "en": "Reactive -OH at the anomeric carbon; free → reducing sugar." } },
+    { "ko": "환원당", "en": "reducing sugar", "def": { "ko": "글리코시드성 -OH가 남아 있어 다른 물질을 환원시키는 당. 모든 단당류, 맥아당, 유당.", "en": "Sugar with a free glycosidic -OH." } },
+    { "ko": "전화당", "en": "invert sugar", "def": { "ko": "설탕을 가수분해한 포도당·과당 등량 혼합물. 설탕보다 달다.", "en": "Equal glucose–fructose mix from sucrose; sweeter." } },
+    { "ko": "아밀로오스", "en": "amylose", "def": { "ko": "포도당이 α-1,4로 직선(나선) 연결된 전분 성분. 요오드 청색, 노화 쉬움.", "en": "Linear α-1,4 starch component; blue with iodine." } },
+    { "ko": "아밀로펙틴", "en": "amylopectin", "def": { "ko": "α-1,4 사슬에 α-1,6 가지가 달린 전분 성분. 찹쌀은 거의 100%.", "en": "Branched starch component (α-1,6)." } },
+    { "ko": "호화", "en": "gelatinization", "def": { "ko": "전분에 물을 넣고 가열하면 미셀이 붕괴되어 부드러운 α-전분이 되는 현상.", "en": "Starch + water + heat → α-starch." } },
+    { "ko": "노화", "en": "retrogradation", "def": { "ko": "호화전분이 저온에서 다시 결정성 β-전분처럼 굳는 현상.", "en": "Gelatinized starch recrystallizes and hardens." } },
+    { "ko": "호정화", "en": "dextrinization", "def": { "ko": "전분을 물 없이 160~170℃로 가열해 덱스트린이 되는 변화.", "en": "Dry heating starch to make dextrin." } },
+    { "ko": "덱스트린(호정)", "en": "dextrin", "def": { "ko": "전분이 분해될 때 생기는 중간산물. 물에 잘 녹고 소화가 잘 됨.", "en": "Intermediate starch breakdown product." } },
+    { "ko": "α-아밀라아제", "en": "α-amylase", "def": { "ko": "전분의 α-1,4 결합을 무작위로 끊는 액화효소.", "en": "Liquefying enzyme; random α-1,4 cuts." } },
+    { "ko": "β-아밀라아제", "en": "β-amylase", "def": { "ko": "비환원 말단부터 맥아당 단위로 자르는 당화효소.", "en": "Saccharifying enzyme; cuts maltose from ends." } },
+    { "ko": "펙틴", "en": "pectin", "def": { "ko": "갈락투론산이 α-1,4로 연결된 세포 사이 접착 물질. 산·당 또는 Ca²⁺로 겔 형성.", "en": "Galacturonic acid polymer; forms gels." } },
+    { "ko": "섬유소(셀룰로오스)", "en": "cellulose", "def": { "ko": "포도당이 β-1,4로 연결된 식물 세포벽 성분. 사람은 소화 못함.", "en": "β-1,4 glucose polymer; indigestible for humans." } }
+  ]
+}

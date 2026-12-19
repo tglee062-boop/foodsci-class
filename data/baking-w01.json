@@ -1,0 +1,85 @@
+{
+  "title": { "ko": "식빵 — 스트레이트법 (샘플)", "en": "White pan bread — straight dough (sample)" },
+  "date": "",
+  "place": { "ko": "제빵실습실", "en": "Bakery lab" },
+  "notice": { "ko": "※ 샘플 배합입니다. 교수님 배합표로 바꿔서 사용하세요.", "en": "Sample formula — replace with your own." },
+
+  "pre": {
+    "objectives": [
+      { "ko": "베이커스 퍼센트로 반죽 무게를 계산할 수 있다.", "en": "Calculate dough weights with baker's percentage." },
+      { "ko": "스트레이트법 식빵의 공정 순서와 온도·시간을 말할 수 있다.", "en": "Describe the straight-dough process with temperatures and times." },
+      { "ko": "믹싱 최종 단계(글루텐 막)를 손으로 확인할 수 있다.", "en": "Check full gluten development by the window-pane test." }
+    ],
+    "summary": [
+      { "ko": "스트레이트법은 모든 재료를 한 번에 믹싱하는 가장 기본적인 제빵법이다.", "en": "Straight dough mixes all ingredients at once." },
+      { "ko": "반죽 온도 27℃를 맞추고, 1차 발효 → 분할 → 둥글리기 → 중간발효 → 성형 → 2차 발효 → 굽기 순서로 진행한다.", "en": "Target 27 °C dough, then ferment, divide, round, rest, shape, proof, bake." },
+      { "ko": "배합표는 밀가루를 100%로 두고 나머지 재료를 비율로 표시한다(베이커스 퍼센트).", "en": "Flour = 100%, everything else relative to it." }
+    ],
+    "checklist": [
+      { "category": { "ko": "위생", "en": "Hygiene" }, "item": { "ko": "위생복·앞치마 착용", "en": "Uniform and apron" } },
+      { "category": { "ko": "위생", "en": "Hygiene" }, "item": { "ko": "위생모 착용 (머리카락이 나오지 않게)", "en": "Hat on, hair covered" } },
+      { "category": { "ko": "위생", "en": "Hygiene" }, "item": { "ko": "손 씻기, 반지·시계·매니큐어 없음", "en": "Wash hands; no rings, watch or nail polish" } },
+      { "category": { "ko": "준비물", "en": "Supplies" }, "item": { "ko": "실습노트, 필기구, 계산기(휴대폰 가능)", "en": "Notebook, pen, calculator" } },
+      { "category": { "ko": "준비물", "en": "Supplies" }, "item": { "ko": "행주 2장, 스크레이퍼", "en": "Two towels, scraper" } }
+    ]
+  },
+
+  "in": {
+    "recipe": {
+      "name": { "ko": "식빵 (스트레이트법)", "en": "White pan bread" },
+      "defaultMode": "piece",
+      "baseFlour": 1000,
+      "pieceWeight": 510,
+      "pieceCount": 4,
+      "ingredients": [
+        { "name": { "ko": "강력분", "en": "Bread flour" }, "percent": 100 },
+        { "name": { "ko": "물", "en": "Water" }, "percent": 62, "note": { "ko": "밀가루 흡수율 따라 60~63", "en": "60–63 by flour" } },
+        { "name": { "ko": "생이스트", "en": "Fresh yeast" }, "percent": 3 },
+        { "name": { "ko": "제빵개량제", "en": "Bread improver" }, "percent": 1 },
+        { "name": { "ko": "소금", "en": "Salt" }, "percent": 2 },
+        { "name": { "ko": "설탕", "en": "Sugar" }, "percent": 5 },
+        { "name": { "ko": "버터(쇼트닝)", "en": "Butter (shortening)" }, "percent": 4, "note": { "ko": "클린업 단계에 투입", "en": "add at clean-up" } },
+        { "name": { "ko": "탈지분유", "en": "Skim milk powder" }, "percent": 3 }
+      ],
+      "note": { "ko": "1개 = 170g × 3덩이 = 510g (풀먼이 아닌 산형 식빵 팬 기준)", "en": "One loaf = 3 × 170 g" }
+    },
+    "process": [
+      { "name": { "ko": "믹싱", "en": "Mixing" }, "temp": { "ko": "반죽 27℃", "en": "dough 27 °C" }, "time": { "ko": "저속 2분 + 중속 10~12분", "en": "low 2 + medium 10–12 min" }, "point": { "ko": "유지는 클린업 단계에 넣고, 최종 단계(얇은 글루텐 막)까지", "en": "Add fat at clean-up; mix to window-pane" } },
+      { "name": { "ko": "1차 발효", "en": "Bulk fermentation" }, "temp": "27℃", "humidity": "75~80%", "time": { "ko": "약 60분", "en": "~60 min" }, "timerMin": 60, "point": { "ko": "부피 3배, 손가락 자국이 그대로 남으면 완료", "en": "3× volume; finger hole stays" } },
+      { "name": { "ko": "분할", "en": "Dividing" }, "time": { "ko": "15분 이내", "en": "within 15 min" }, "point": { "ko": "170g씩 정확히 (저울 확인)", "en": "170 g pieces" } },
+      { "name": { "ko": "둥글리기", "en": "Rounding" }, "point": { "ko": "매끈한 면이 위로, 이음매는 아래로", "en": "Smooth side up" } },
+      { "name": { "ko": "중간 발효", "en": "Bench rest" }, "time": { "ko": "15분", "en": "15 min" }, "timerMin": 15, "point": { "ko": "비닐로 덮어 마르지 않게", "en": "Cover to prevent drying" } },
+      { "name": { "ko": "성형", "en": "Shaping" }, "point": { "ko": "밀대로 가스 빼고 3겹 접어 말기", "en": "Degas, fold in thirds, roll" } },
+      { "name": { "ko": "팬닝", "en": "Panning" }, "point": { "ko": "이음매를 아래로, 3덩이 간격 일정하게", "en": "Seam down, even spacing" } },
+      { "name": { "ko": "2차 발효", "en": "Final proof" }, "temp": "35~38℃", "humidity": "85%", "time": { "ko": "약 40분", "en": "~40 min" }, "timerMin": 40, "point": { "ko": "반죽 윗면이 팬 높이보다 1cm 위", "en": "1 cm above the pan rim" } },
+      { "name": { "ko": "굽기", "en": "Baking" }, "temp": "180~190℃", "time": { "ko": "30~35분", "en": "30–35 min" }, "timerMin": 30, "point": { "ko": "윗면·옆면 황금갈색, 굽고 나서 바로 팬에서 꺼내기", "en": "Golden top and sides; de-pan at once" } },
+      { "name": { "ko": "냉각", "en": "Cooling" }, "time": { "ko": "35~40℃까지", "en": "to 35–40 °C" }, "point": { "ko": "식힘망 위에서. 뜨거울 때 자르면 찌그러짐", "en": "On a rack; don't slice hot" } }
+    ]
+  },
+
+  "post": {
+    "quiz": [
+      { "type": "mc", "question": { "ko": "스트레이트법 식빵의 반죽 희망 온도는?", "en": "Target dough temperature?" }, "options": ["20℃", "24℃", "27℃", "35℃"], "answer": 2, "explanation": { "ko": "스트레이트법은 보통 27℃를 목표로 한다.", "en": "Usually 27 °C." } },
+      { "type": "mc", "question": { "ko": "밀가루 1,000g, 소금 2%일 때 소금 무게는?", "en": "Flour 1,000 g, salt 2% → salt?" }, "options": ["2g", "20g", "200g", "0.2g"], "answer": 1, "explanation": { "ko": "1,000 × 0.02 = 20g. 베이커스 퍼센트는 밀가루 무게가 기준.", "en": "1,000 × 0.02 = 20 g." } },
+      { "type": "mc", "question": { "ko": "버터(유지)를 넣는 시점은?", "en": "When is the fat added?" }, "options": [{ "ko": "처음부터", "en": "At the start" }, { "ko": "클린업 단계", "en": "Clean-up stage" }, { "ko": "1차 발효 후", "en": "After fermentation" }, { "ko": "성형할 때", "en": "During shaping" }], "answer": 1, "explanation": { "ko": "유지는 글루텐 형성을 방해하므로 반죽이 한 덩어리가 된 클린업 단계에 넣는다.", "en": "Fat interferes with gluten, so add at clean-up." } },
+      { "type": "ox", "question": { "ko": "2차 발효는 1차 발효보다 온도와 습도가 높다.", "en": "Final proof is warmer and more humid than bulk fermentation." }, "answer": "O", "explanation": { "ko": "1차 27℃·75~80%, 2차 35~38℃·85%.", "en": "27 °C/75–80% vs 35–38 °C/85%." } },
+      { "type": "ox", "question": { "ko": "구운 식빵은 팬에 넣은 채로 완전히 식힌다.", "en": "Cool the bread in the pan." }, "answer": "X", "explanation": { "ko": "바로 꺼내야 수증기가 차서 옆면이 주저앉는(케이브인) 것을 막는다.", "en": "De-pan at once to prevent keyholing." } }
+    ],
+    "review": [
+      { "ko": "내 반죽 온도는 몇 ℃였나? 27℃와 차이가 났다면 이유는?", "en": "What was your dough temperature?" },
+      { "ko": "부피·껍질 색·속결 중 가장 아쉬운 점과 다음 개선 방법", "en": "One thing to improve next time" }
+    ],
+    "feedbackUrl": ""
+  },
+
+  "glossary": [
+    { "ko": "베이커스 퍼센트", "en": "baker's percentage", "def": { "ko": "밀가루를 100으로 두고 각 재료를 비율로 나타낸 배합 표기법.", "en": "Each ingredient as a % of flour weight." } },
+    { "ko": "스트레이트법", "en": "straight dough method", "def": { "ko": "모든 재료를 한 번에 섞어 반죽하는 제빵법.", "en": "All ingredients mixed at once." } },
+    { "ko": "클린업 단계", "en": "clean-up stage", "def": { "ko": "재료가 섞여 반죽이 볼 벽에서 떨어지기 시작하는 단계. 유지 투입 시점.", "en": "Dough leaves the bowl side; add fat here." } },
+    { "ko": "글루텐 막", "en": "window-pane", "def": { "ko": "반죽을 얇게 늘렸을 때 찢어지지 않고 비치는 막. 믹싱 완료 신호.", "en": "Thin translucent film = fully mixed." } },
+    { "ko": "1차 발효", "en": "bulk fermentation", "def": { "ko": "믹싱 후 반죽 전체를 발효시키는 단계.", "en": "First rise of the whole dough." } },
+    { "ko": "중간 발효", "en": "bench rest", "def": { "ko": "둥글리기 후 글루텐을 쉬게 하는 짧은 발효.", "en": "Short rest after rounding." } },
+    { "ko": "2차 발효", "en": "final proof", "def": { "ko": "팬닝 후 굽기 전 마지막 발효.", "en": "Last rise before baking." } },
+    { "ko": "팬닝", "en": "panning", "def": { "ko": "성형한 반죽을 틀에 넣는 것.", "en": "Placing shaped dough in pans." } }
+  ]
+}

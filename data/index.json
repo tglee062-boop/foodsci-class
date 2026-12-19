@@ -1,0 +1,30 @@
+{
+  "siteTitle": { "ko": "외식조리제빵과 수업 길잡이", "en": "Culinary & Baking Class Guide" },
+  "intro": {
+    "ko": "수업 전에는 예습, 수업 중에는 실습·개념 도식, 수업 후에는 퀴즈로 복습해요.",
+    "en": "Preview before class, practice and visual concepts during class, and review with quizzes after class."
+  },
+  "currentWeek": "foodsci-w03",
+  "semesterStart": "",
+  "feedbackUrl": "",
+  "courses": [
+    {
+      "id": "foodsci",
+      "icon": "🧪",
+      "title": { "ko": "식품학", "en": "Food Science" },
+      "desc": { "ko": "1학년 · 식품 성분의 구조와 조리·가공 중 변화", "en": "Year 1 · Structure of food components and their changes" },
+      "weeks": [
+        { "id": "foodsci-w03", "week": 3, "title": { "ko": "탄수화물", "en": "Carbohydrates" }, "file": "foodsci-w03.json" }
+      ]
+    },
+    {
+      "id": "baking",
+      "icon": "🍞",
+      "title": { "ko": "실무제빵실습", "en": "Practical Baking" },
+      "desc": { "ko": "배합표 계산 · 공정 타이머 · 실습지 인쇄", "en": "Formula calculator · process timers · printable lab sheets" },
+      "weeks": [
+        { "id": "baking-w01", "week": 1, "title": { "ko": "식빵 (스트레이트법)", "en": "White pan bread (straight dough)" }, "file": "baking-w01.json" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#6b3f1d">
+  <title>외식조리제빵과 수업 길잡이</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍞%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <script>
+    // 화면 깜빡임 없이 저장된 모드·테마를 먼저 적용
+    (function () {
+      try {
+        var t = localStorage.getItem('ui.theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/" aria-label="홈">
+        <span class="brand-mark" aria-hidden="true">🍞</span>
+        <span class="brand-text">
+          <strong data-i18n="siteTitle">수업 길잡이</strong>
+          <small data-i18n="siteSub">식품학 · 제빵 수업</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="보조 메뉴">
+        <a href="#/recipes" data-i18n="navRecipes">레시피</a>
+        <a href="#/glossary" data-i18n="navGlossary">용어사전</a>
+        <a href="#/search" data-i18n="navSearch">검색</a>
+      </nav>
+      <div class="topbar-tools">
+        <div class="mode-switch" role="group" aria-label="화면 모드">
+          <button type="button" data-mode="phone" title="휴대폰"><span aria-hidden="true">📱</span><span class="lbl" data-i18n="modePhone">휴대폰</span></button>
+          <button type="button" data-mode="tablet" title="태블릿"><span aria-hidden="true">📲</span><span class="lbl" data-i18n="modeTablet">태블릿</span></button>
+          <button type="button" data-mode="desktop" title="노트북·PC"><span aria-hidden="true">💻</span><span class="lbl" data-i18n="modeDesktop">노트북·PC</span></button>
+          <button type="button" data-mode="auto" class="auto" data-i18n="modeAuto">자동</button>
+        </div>
+        <button type="button" class="icon-btn" id="themeBtn" aria-label="다크모드 전환">🌙</button>
+        <button type="button" class="icon-btn" id="langBtn" aria-label="언어 전환">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="교과목·주차 목록"></aside>
+    <main id="main" class="main" tabindex="-1">
+      <p class="loading">불러오는 중…</p>
+    </main>
+  </div>
+
+  <nav class="tabbar" id="tabbar" aria-label="수업 단계" hidden></nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>이 사이트는 JavaScript가 필요합니다.</noscript>
+  <script src="js/diagrams.js?v=2"></script>
+  <script src="js/mol3d.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
+</body>
+</html>
